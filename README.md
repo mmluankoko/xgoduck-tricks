@@ -8,7 +8,7 @@
 
 | 目录 | 动作 | 模型 | 演示 |
 | --- | --- | --- | --- |
-| [`crane_stance/`](./crane_stance/) | 金鸡独立（Crane Stance） | `crane_stance_v5_4000.onnx` | 待补 |
+| [`crane_stance/`](./crane_stance/) | 金鸡独立（Crane Stance） | `crane_stance_v5_4000.onnx` | <img src="./crane_stance/crane_stance.gif" width="220" alt="Crane Stance"> |
 
 实机测试前确认舵机和 IMU 标定正常，新动作记得在平地上先扶着试。
 
@@ -20,6 +20,6 @@ Custom ONNX tricks I trained for **XGO-Duck**. One folder per trick, with model 
 
 | Folder | Trick | Model | Demo |
 | --- | --- | --- | --- |
-| [`crane_stance/`](./crane_stance/) | Crane Stance | `crane_stance_v5_4000.onnx` | TBD |
+| [`crane_stance/`](./crane_stance/) | Crane Stance | `crane_stance_v5_4000.onnx` | <img src="./crane_stance/crane_stance.gif" width="220" alt="Crane Stance"> |
 
 Make sure your servos and IMU are calibrated before running these on a real robot, and keep a hand nearby on a flat surface when trying a new policy.

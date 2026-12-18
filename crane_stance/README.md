@@ -7,7 +7,8 @@
 单脚高抬腿平衡，左右脚都能立，脖子会自己反摆找平衡。
 
 - 模型：[`crane_stance_v5_4000.onnx`](./crane_stance_v5_4000.onnx)
-- 实拍 GIF：待补
+
+<img src="./crane_stance.gif" width="420" alt="Crane Stance">
 
 ### Runtime 配置
 
@@ -55,7 +56,8 @@
 High-clearance single-leg balance on either foot, with the 4-DoF neck actively counter-balancing.
 
 - Model: [`crane_stance_v5_4000.onnx`](./crane_stance_v5_4000.onnx)
-- Demo GIFs: TBD
+
+<img src="./crane_stance.gif" width="420" alt="Crane Stance">
 
 ### Runtime Notes
 
