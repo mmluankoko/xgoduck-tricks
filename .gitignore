@@ -1,0 +1,16 @@
+# OS & Editor
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.tmp
+.vscode/
+.idea/
+
+# Python / Cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Raw unedited media (keep compressed gifs/assets only)
+raw_media/
