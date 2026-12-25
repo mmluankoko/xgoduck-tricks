@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "defaults": {
+    "axis_signs": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "head_scale": 1.0,
+    "mouth_max_deg": 30.0,
+    "codec_motion_delay_ms": 500,
+    "offline_motion_delay_ms": 80
+  },
+  "emotions": {
+    "nailong_laugh_v6": {
+      "label_zh": "奶龙大笑",
+      "label_en": "Nailong Laugh",
+      "tier": 2,
+      "risk": "high",
+      "standing_body": true,
+      "duration_s": 4.6,
+      "max_repeats": 10,
+      "keyframes": "keyframes/nailong_laugh_v6.json",
+      "sounds": [
+        "sounds/nailong_laugh.wav"
+      ],
+      "sound_at_s": 0.0,
+      "description": "左右两次深弯，捧腹连点四下，双膝大幅回弹，伸颈仰天长笑。请扶护，先试一轮。"
+    }
+  }
+}

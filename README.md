@@ -4,11 +4,12 @@
 
 ## 中文
 
-我自己给 **XGO-Duck** 训的一些动作 ONNX。每个动作一个目录，里面放权重、实拍 GIF 和跑起来需要改的 Runtime 参数。
+我给 **XGO-Duck** 做的动作合集。每个动作一个目录，附演示和 Runtime 接入说明。
 
-| 目录 | 动作 | 模型 | 演示 |
+| 动作 | 实现方式 | 导入说明 | 演示 |
 | --- | --- | --- | --- |
-| [`crane_stance/`](./crane_stance/) | 金鸡独立（Crane Stance） | `crane_stance_v5_4000.onnx` | <img src="./crane_stance/crane_stance.gif" width="220" alt="Crane Stance"> |
+| [金鸡独立](./crane_stance/) | 自训练 ONNX | [模型与关节参数](./crane_stance/README.md) | <img src="./crane_stance/crane_stance.gif" width="220" alt="金鸡独立实拍"> |
+| [奶龙大笑](./nailong_laugh/) | 50 Hz 全身关键帧与同步笑声 | [v0.3.10 Agent 导入指南](./nailong_laugh/GUIDE.md) | <img src="./nailong_laugh/nailong_laugh.gif" width="220" alt="奶龙大笑模型预览"> |
 
 实机测试前确认舵机和 IMU 标定正常，新动作记得在平地上先扶着试。
 
@@ -16,10 +17,11 @@
 
 ## English
 
-Custom ONNX tricks I trained for **XGO-Duck**. One folder per trick, with model weights, demo GIFs, and the runtime tweaks needed to run them on hardware.
+My collection of **XGO-Duck** tricks. Each folder includes a preview and Runtime integration notes.
 
-| Folder | Trick | Model | Demo |
+| Trick | Implementation | Integration | Demo |
 | --- | --- | --- | --- |
-| [`crane_stance/`](./crane_stance/) | Crane Stance | `crane_stance_v5_4000.onnx` | <img src="./crane_stance/crane_stance.gif" width="220" alt="Crane Stance"> |
+| [Crane Stance](./crane_stance/) | Custom ONNX policy | [Model and joint settings](./crane_stance/README.md) | <img src="./crane_stance/crane_stance.gif" width="220" alt="Crane Stance on hardware"> |
+| [Nailong Laugh](./nailong_laugh/) | 50 Hz full-body keyframes and synchronized audio | [v0.3.10 agent guide](./nailong_laugh/GUIDE.md) | <img src="./nailong_laugh/nailong_laugh.gif" width="220" alt="Nailong Laugh model preview"> |
 
-Make sure your servos and IMU are calibrated before running these on a real robot, and keep a hand nearby on a flat surface when trying a new policy.
+Check servo and IMU calibration before testing. Support the duck on a level surface for the first run.

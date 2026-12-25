@@ -1,0 +1,7 @@
+# The motion fingerprint uses the exact keyframe bytes on every OS.
+custom_emotions/keyframes/*.json -text diff whitespace=cr-at-eol
+custom_emotions/manifest.json text eol=lf
+*.gif binary
+*.wav binary
+*.md text eol=lf
+*.txt text eol=lf
